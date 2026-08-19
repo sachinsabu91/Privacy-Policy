@@ -258,7 +258,7 @@
 
     <div class="highlight-card">
         <strong>Privacy Snapshot</strong>
-        Your date and calculation data is stored strictly on your device. We do not require accounts, do not collect personal contact details, and only process anonymous telemetry and crash data to keep the app reliable.
+        Your date and calculation data is stored strictly on your device. We do not require accounts, do not collect personal contact details, and only process pseudonymous telemetry, crash reports, and advertising identifiers to maintain stability and keep core features free.
     </div>
 
     <section class="card">
@@ -277,10 +277,24 @@
     </section>
 
     <section class="card">
-        <h2>2. Third-Party Service Providers</h2>
-        <p>We use industry-standard SDKs to provide crash reporting and performance metrics. These services operate under their own privacy disclosures:</p>
+        <h2>2. Advertising & Identifiers</h2>
+        <p>We use third-party advertising partners to serve ads within the app to support ongoing development.</p>
+        <ul>
+            <li><strong>Google AdMob:</strong> We integrate Google AdMob to deliver banner, interstitial, and rewarded ad placements. AdMob may collect and process device identifiers (such as the Apple IDFA or Android Advertising ID), coarse location, and ad interaction metrics to deliver and measure ad performance.</li>
+            <li><strong>App Tracking Transparency (iOS):</strong> On iOS devices, we request your explicit permission via Apple's App Tracking Transparency (ATT) framework before accessing your device's advertising identifier for tracking or personalized advertising.</li>
+            <li><strong>Consent Management (GDPR/EEA):</strong> For users located in the European Economic Area (EEA) and the UK, we use Google's User Messaging Platform (UMP) SDK to collect and manage user consent for ad personalization and cookie/identifier access.</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>3. Third-Party Service Providers</h2>
+        <p>We partner with industry-standard SDKs to provide analytics, crash reporting, and ad delivery. These services operate under their respective privacy policies:</p>
         
         <div class="sdk-grid">
+            <div class="sdk-item">
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a>
+                <span>Ad delivery & monetization</span>
+            </div>
             <div class="sdk-item">
                 <a href="https://firebase.google.com/policies/analytics" target="_blank" rel="noopener">Firebase Analytics</a>
                 <span>Product telemetry</span>
@@ -297,24 +311,24 @@
     </section>
 
     <section class="card">
-        <h2>3. Data Protection & Global Rights (GDPR / CCPA / CPRA)</h2>
+        <h2>4. Data Protection & Global Rights (GDPR / CCPA / CPRA)</h2>
         <p>Regardless of your region, we apply strict data minimization standards:</p>
         <ul>
-            <li><strong>Legal Bases (EEA & UK GDPR):</strong> Telemetry and crash reports are collected based on our <em>Legitimate Interests</em> (Art. 6(1)(f)) to provide a stable, functional tool.</li>
-            <li><strong>No Sale of Data:</strong> We do not sell, rent, or trade your personal data or device identifiers for cross-context behavioral advertising.</li>
-            <li><strong>Encryption:</strong> All analytics traffic is securely transmitted via <strong>HTTPS / TLS</strong>.</li>
-            <li><strong>Opt-Out:</strong> You can restrict analytics identifiers via your operating system settings (<em>"Ask App not to Track"</em> on iOS or <em>"Delete advertising ID"</em> on Android).</li>
+            <li><strong>Legal Bases (EEA & UK GDPR):</strong> Telemetry and crash reports are collected based on our <em>Legitimate Interests</em> (Art. 6(1)(f)). Ad personalization and tracking identifiers are processed strictly on the basis of your <em>Consent</em> (Art. 6(1)(a)).</li>
+            <li><strong>No Direct Sale of Personal Data:</strong> We do not sell or rent personal information such as names, emails, or calculation records to third parties.</li>
+            <li><strong>Encryption:</strong> All analytics and ad network requests are securely transmitted via <strong>HTTPS / TLS</strong>.</li>
+            <li><strong>Opt-Out & Privacy Controls:</strong> You can modify tracking permissions at any time via your device settings (<em>Settings &gt; Privacy &amp; Security &gt; Tracking</em> on iOS, or <em>Settings &gt; Privacy &gt; Ads</em> on Android).</li>
         </ul>
     </section>
 
     <section class="card">
-        <h2>4. Data Deletion & Inquiries</h2>
-        <p>Because the app does not maintain user accounts or personal profiles, telemetry data is pseudonymous. If you wish to submit a deletion or information request regarding logs, reach out directly with your diagnostic identifier.</p>
+        <h2>5. Data Deletion & Inquiries</h2>
+        <p>Because the app does not maintain user accounts or personal identity records, operational data is pseudonymous. If you have questions regarding your diagnostic identifiers or wish to exercise statutory data rights, contact us directly.</p>
         <p><strong>Contact:</strong> <a href="mailto:utilityappstudios@gmail.com">utilityappstudios@gmail.com</a></p>
     </section>
 
     <section class="card">
-        <h2>5. Children’s Privacy</h2>
+        <h2>6. Children’s Privacy</h2>
         <p>This service is not directed to children under 13 (or under 16 in applicable jurisdictions). We do not knowingly collect personal data from children. If you believe such data has been provided inadvertently, please contact us immediately for removal.</p>
     </section>
 
